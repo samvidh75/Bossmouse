@@ -5,8 +5,8 @@ Use an Apple silicon Mac running macOS 14 or later. The combined build targets a
 ## Get the source
 
 ```sh
-git clone https://github.com/samvidh75/Bossmouse.git
-cd Bossmouse
+git clone https://github.com/samvidh75/Skyfall.git
+cd Skyfall
 xcode-select -p
 swift --version
 python3.13 --version

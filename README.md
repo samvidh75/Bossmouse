@@ -7,12 +7,12 @@
 Tell Bossmouse what you need. Follow the little gold mouse as it works on your screen.</p>
 
 <p align="center">
-  <a href="https://github.com/samvidh75/Bossmouse/raw/v1.0.1/docs/assets/Skyfall-demo.mp4"><img src="docs/assets/skyfall.gif" width="640" alt="Bossmouse practice demo. The blue dot selects the search field, types Jev and finds Jev Lindqvist."></a><br>
-  <sub>Built-in practice demo · <a href="https://github.com/samvidh75/Bossmouse/raw/v1.0.1/docs/assets/Skyfall-demo.mp4">Download the full practice demo (MP4)</a></sub>
+  <a href="https://github.com/samvidh75/Skyfall/raw/v1.0.1/docs/assets/Skyfall-demo.mp4"><img src="docs/assets/skyfall.gif" width="640" alt="Bossmouse practice demo. The blue dot selects the search field, types Jev and finds Jev Lindqvist."></a><br>
+  <sub>Built-in practice demo · <a href="https://github.com/samvidh75/Skyfall/raw/v1.0.1/docs/assets/Skyfall-demo.mp4">Download the full practice demo (MP4)</a></sub>
 </p>
 
 <p align="center">
-  <a href="https://github.com/samvidh75/Bossmouse/releases/download/v1.0.1/Skyfall-macOS.dmg"><img src="https://img.shields.io/badge/Download_for_Mac-1.0.1-155DFB?style=for-the-badge&amp;logo=apple&amp;logoColor=white" alt="Download Bossmouse 1.0.1 for Mac (DMG)"></a><br>
+  <a href="https://github.com/samvidh75/Skyfall/releases/download/v1.0.1/Skyfall-macOS.dmg"><img src="https://img.shields.io/badge/Download_for_Mac-1.0.1-155DFB?style=for-the-badge&amp;logo=apple&amp;logoColor=white" alt="Download Bossmouse 1.0.1 for Mac (DMG)"></a><br>
   <sub>Apple silicon · macOS 14 or later · Ad-hoc signed, not notarized</sub>
 </p>
 
@@ -28,7 +28,7 @@ Bossmouse is a voice and screen agent that lives in your Mac’s menu bar. Speak
 
 Version 1.0.1 was released before the app was renamed, so that download still says **Skyfall**. [Build from source](docs/SETUP.md) to get Bossmouse.
 
-1. [Download Skyfall-macOS.dmg](https://github.com/samvidh75/Bossmouse/releases/download/v1.0.1/Skyfall-macOS.dmg) and [SHA256SUMS](https://github.com/samvidh75/Bossmouse/releases/download/v1.0.1/SHA256SUMS) to Downloads. Verify them in Terminal with `cd ~/Downloads && shasum -a 256 -c SHA256SUMS`. Continue only if Skyfall-macOS.dmg passes.
+1. [Download Skyfall-macOS.dmg](https://github.com/samvidh75/Skyfall/releases/download/v1.0.1/Skyfall-macOS.dmg) and [SHA256SUMS](https://github.com/samvidh75/Skyfall/releases/download/v1.0.1/SHA256SUMS) to Downloads. Verify them in Terminal with `cd ~/Downloads && shasum -a 256 -c SHA256SUMS`. Continue only if Skyfall-macOS.dmg passes.
 2. Open the disk image, drag **Skyfall** to **Applications**, then open it from there. The app includes its Python runtime.
 3. This build has no Apple Developer ID or notarization. If macOS blocks the first launch, review [Apple’s first-open guidance](https://support.apple.com/en-us/102445). Only if you trust this download, use **System Settings → Privacy & Security → Open Anyway**. Your Mac may request permissions again after an update.
 
@@ -36,7 +36,7 @@ Version 1.0.1 was released before the app was renamed, so that download still sa
 <summary>Download, verify and open the disk image in Terminal</summary>
 
 ```sh
-(cd "$(mktemp -d)" && curl -fL -o Skyfall-macOS.dmg https://github.com/samvidh75/Bossmouse/releases/download/v1.0.1/Skyfall-macOS.dmg && echo '8af4e2877aba091b7fc2dc606b31694d5cb7bb07762978609104f5d578ff3bd7  Skyfall-macOS.dmg' | shasum -a 256 -c - && open Skyfall-macOS.dmg)
+(cd "$(mktemp -d)" && curl -fL -o Skyfall-macOS.dmg https://github.com/samvidh75/Skyfall/releases/download/v1.0.1/Skyfall-macOS.dmg && echo '8af4e2877aba091b7fc2dc606b31694d5cb7bb07762978609104f5d578ff3bd7  Skyfall-macOS.dmg' | shasum -a 256 -c - && open Skyfall-macOS.dmg)
 ```
 
 Drag Skyfall to Applications and follow the first-open instructions above.
@@ -85,7 +85,7 @@ Anyone near the microphone can issue commands. With cloud speech, the default, L
 
 ## Help improve Bossmouse
 
-If Bossmouse saved you time, **star this repository** so you can find it again. If a command failed, [report it](https://github.com/samvidh75/Bossmouse/issues/new) with a sample command, your macOS version, the mode and what happened. Leave out API keys and private screen content.
+If Bossmouse saved you time, **star this repository** so you can find it again. If a command failed, [report it](https://github.com/samvidh75/Skyfall/issues/new) with a sample command, your macOS version, the mode and what happened. Leave out API keys and private screen content.
 
 Developers can start with the [Swift client and Python planner architecture](docs/ARCHITECTURE.md) or [add a regression test](CONTRIBUTING.md) for a command that failed.
 
